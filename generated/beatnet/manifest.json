@@ -1,0 +1,159 @@
+{
+  "model_id": 1,
+  "source_checkpoint": "../mir-core/mir_core/checkpoints/beatnet/model_1_weights.pt",
+  "architecture": "mir_core.models.beatnet BeatNet model-1 baseline, float32 Conv1D + Linear + 2-layer LSTM + Linear + Softmax",
+  "input_features": 272,
+  "output_values": 3,
+  "parameter_count": 402325,
+  "weight_bytes_float32": 1609300,
+  "tensors": [
+    {
+      "name": "conv1.weight",
+      "symbol": "kConv1Weight",
+      "shape": [
+        2,
+        1,
+        10
+      ],
+      "offset_bytes": 0,
+      "size": 20,
+      "bytes": 80
+    },
+    {
+      "name": "conv1.bias",
+      "symbol": "kConv1Bias",
+      "shape": [
+        2
+      ],
+      "offset_bytes": 80,
+      "size": 2,
+      "bytes": 8
+    },
+    {
+      "name": "linear0.weight",
+      "symbol": "kLinear0Weight",
+      "shape": [
+        150,
+        262
+      ],
+      "offset_bytes": 88,
+      "size": 39300,
+      "bytes": 157200
+    },
+    {
+      "name": "linear0.bias",
+      "symbol": "kLinear0Bias",
+      "shape": [
+        150
+      ],
+      "offset_bytes": 157288,
+      "size": 150,
+      "bytes": 600
+    },
+    {
+      "name": "lstm.weight_ih_l0",
+      "symbol": "kLstmWeightIhL0",
+      "shape": [
+        600,
+        150
+      ],
+      "offset_bytes": 157888,
+      "size": 90000,
+      "bytes": 360000
+    },
+    {
+      "name": "lstm.weight_hh_l0",
+      "symbol": "kLstmWeightHhL0",
+      "shape": [
+        600,
+        150
+      ],
+      "offset_bytes": 517888,
+      "size": 90000,
+      "bytes": 360000
+    },
+    {
+      "name": "lstm.bias_ih_l0",
+      "symbol": "kLstmBiasIhL0",
+      "shape": [
+        600
+      ],
+      "offset_bytes": 877888,
+      "size": 600,
+      "bytes": 2400
+    },
+    {
+      "name": "lstm.bias_hh_l0",
+      "symbol": "kLstmBiasHhL0",
+      "shape": [
+        600
+      ],
+      "offset_bytes": 880288,
+      "size": 600,
+      "bytes": 2400
+    },
+    {
+      "name": "lstm.weight_ih_l1",
+      "symbol": "kLstmWeightIhL1",
+      "shape": [
+        600,
+        150
+      ],
+      "offset_bytes": 882688,
+      "size": 90000,
+      "bytes": 360000
+    },
+    {
+      "name": "lstm.weight_hh_l1",
+      "symbol": "kLstmWeightHhL1",
+      "shape": [
+        600,
+        150
+      ],
+      "offset_bytes": 1242688,
+      "size": 90000,
+      "bytes": 360000
+    },
+    {
+      "name": "lstm.bias_ih_l1",
+      "symbol": "kLstmBiasIhL1",
+      "shape": [
+        600
+      ],
+      "offset_bytes": 1602688,
+      "size": 600,
+      "bytes": 2400
+    },
+    {
+      "name": "lstm.bias_hh_l1",
+      "symbol": "kLstmBiasHhL1",
+      "shape": [
+        600
+      ],
+      "offset_bytes": 1605088,
+      "size": 600,
+      "bytes": 2400
+    },
+    {
+      "name": "linear.weight",
+      "symbol": "kLinearWeight",
+      "shape": [
+        3,
+        150
+      ],
+      "offset_bytes": 1607488,
+      "size": 450,
+      "bytes": 1800
+    },
+    {
+      "name": "linear.bias",
+      "symbol": "kLinearBias",
+      "shape": [
+        3
+      ],
+      "offset_bytes": 1609288,
+      "size": 3,
+      "bytes": 12
+    }
+  ]
+}

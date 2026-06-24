@@ -1,0 +1,42 @@
+{
+  "model": "mir_core.models.bock_tcn.BockTCN",
+  "status": "placeholder_zero_weights",
+  "trained": false,
+  "warning": "These zero weights are only placeholders. Export a trained checkpoint before expecting beat detection.",
+  "input": {
+    "shape": [
+      128,
+      81
+    ],
+    "meaning": "128 frames of 81-band log-magnitude features"
+  },
+  "output": {
+    "shape": [
+      124,
+      2
+    ],
+    "channels": [
+      "beat",
+      "downbeat"
+    ]
+  },
+  "architecture": {
+    "matches_mir_core_file": "mir_core/models/bock_tcn/tcn.py",
+    "filters": 16,
+    "tcn_layers": 11,
+    "tcn_kernel": 5,
+    "dilations": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128,
+      256,
+      512,
+      1024
+    ]
+  }
+}

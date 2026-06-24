@@ -1,0 +1,3 @@
+# Keep local model checkpoints out of git.
+*
+!.gitignore

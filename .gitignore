@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# PlatformIO and build output
+.pio/
+.pioenvs/
+.piolibdeps/
+build/
+dist/
+
+# Local-only checkpoints and temporary files
+checkpoints/*
+!checkpoints/.gitignore
+*.tmp
+*.log
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

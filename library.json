@@ -1,0 +1,18 @@
+{
+  "name": "MirCoreMcu",
+  "version": "0.1.0",
+  "description": "MCU-oriented MIR Core C++ inference runtime and checkpoint exporters.",
+  "build": {
+    "includeDir": "src",
+    "srcDir": ".",
+    "srcFilter": [
+      "+<src/mir_core_mcu/models/bock_tcn/bock_tcn_mcu_infer.cpp>",
+      "+<src/mir_core_mcu/models/beatnet/beatnet.cpp>",
+      "+<src/mir_core_mcu/models/beast/beast.cpp>",
+      "+<src/mir_core_mcu/models/classifier/classifier.cpp>",
+      "+<src/mir_core_mcu/models/spectnt/spectnt.cpp>",
+      "+<generated/beatnet/beatnet_mcu_model.cpp>",
+      "+<generated/bock_tcn/bock_tcn_mcu_model.cpp>"
+    ]
+  }
+}
